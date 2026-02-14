@@ -1,0 +1,330 @@
+:root {
+  --c-dark: #212529;
+  --c-brand: #572de4;
+  --c-brand-light: #6270dd;
+  --c-brand-rgb: 78, 87, 212;
+  --c-body: #727272;
+  --transition: all 0.5s ease;
+  --bow-shadow: 0px 15px 25px rgb(0, 0, 0, 0.08);
+}
+body {
+  font-family: sans-serif;
+  line-height: 1.7;
+  background-color: white;
+}
+a {
+  color: var(--c-body);
+  text-decoration: none;
+  transition: var(--transition);
+}
+.btn-brand {
+  color: white;
+  background-color: var(--c-brand);
+  border-radius: 0%;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--c-brand);
+  padding: 10px 24px;
+  text-transform: uppercase;
+}
+.btn-brand:hover {
+  color: white;
+  background-color: var(--c-brand-light);
+  border: 1px solid var(--c-brand-light);
+}
+.navbar {
+  box-shadow: 0px 15px 25px rgb(0, 0, 0, 0.08);
+  background-color: white;
+}
+.navbar-nav .nav-link {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--c-dark);
+}
+.navbar-nav .nav-link.active,
+.nav-link:hover {
+  color: var(--c-brand);
+
+  border-radius: 5px;
+  border-bottom: 1.5px solid var(--c-brand);
+  background-color: #b3baeb;
+  /* box-shadow: 2px 2px 2px  rgb(218, 215, 215); */
+  padding: 10px;
+}
+
+.text-blue {
+  color: #572de4;
+}
+.btn-light {
+  border-radius: 0%;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.hero {
+  background: linear-gradient(
+      rgba(var(--c-brand-rgb), 0.507),
+      rgba(var(--c-brand-rgb), 0.438)
+    ),
+    url(https://miro.medium.com/v2/resize:fit:643/1*06ujBAXVeGHGifgqzuMn6Q.jpeg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+
+#about img {
+  height: 500px;
+  width: 400px;
+  background-size: cover;
+  padding: 30px;
+  padding-right: 0px;
+}
+#about h1 {
+  color: #212529;
+}
+.line {
+  width: 60px;
+  height: 4px;
+  background-color: #572de4;
+  margin: 16px auto 24px auto;
+}
+.row-content {
+  max-width: 500px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+}
+.content {
+  width: 100%;
+  margin-right: 0px;
+}
+.icon-box {
+  width: 70px;
+  height: 70px;
+  background: rgba(var(--c-brand-rgb), 0.4);
+  color: #212579;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  flex: none;
+  margin: 24px;
+}
+.shadow {
+  box-shadow: var(--bow-shadow);
+}
+.services {
+  box-shadow: var(--bow-shadow);
+  text-align: center;
+  position: relative;
+}
+.services::after {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  background: rgba(var(--c-brand-rgb), 0.2);
+  width: 40px;
+  height: 40px;
+  transition: var(--transition);
+  z-index: -1;
+  color: white;
+}
+.services:hover::after {
+  width: 100%;
+  height: 100%;
+  background: rgba(var(--c-brand-rgb), 1);
+}
+.services:hover {
+  color: white;
+}
+.services:hover .icon-box {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+.counter {
+  background: linear-gradient(
+      rgba(var(--c-brand-rgb), 0.8),
+      rgba(var(--c-brand-rgb), 0.8)
+    ),
+    url(https://www.atsinc.com/hubfs/Blogs/Corporate%20Recruiting/Pros%20and%20Cons%20of%20Open%20Office%20Environment/Employees-working-in-open-office.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+.img-zoom {
+  object-fit: contain;
+  position: relative;
+  overflow: hidden;
+}
+.img-zoom img {
+  transition: var(--transition);
+}
+.portfolio-img {
+  width: 100%;
+  position: relative;
+  object-fit: cover;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.portfolio-img:hover .img-zoom img {
+  transform: scale(1.1);
+}
+.portfolio-img .icon-box {
+  background: #572de4;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  color: white;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+.portfolio-img:hover .icon-box {
+  top: 50%;
+  opacity: 1;
+}
+.port-image1 {
+  height: 450px;
+  width: 100%;
+}
+.port-image2 {
+  height: 200px;
+  width: 100%;
+}
+.port-image3 {
+  height: 250px;
+  width: 100%;
+}
+.port-image4 {
+  height: 400px;
+  width: 100%;
+}
+.review-img img {
+  margin-top: 5px;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+}
+.reviews-head {
+  box-shadow: var(--bow-shadow);
+  position: relative;
+}
+.review-img {
+  display: flex;
+  margin-bottom: 20px;
+}
+.reviews-head::after {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background-color: white;
+  position: absolute;
+  bottom: -14px;
+  left: 20px;
+  transform: rotate(45deg);
+}
+.reviews {
+  position: relative;
+}
+.reviews small {
+  font-weight: 600;
+  color: #572de4;
+  text-transform: uppercase;
+}
+.team-img,
+.team-member img {
+  height: 480px;
+  background-position: center;
+  background-size: cover;
+}
+.team-member-content {
+  position: absolute;
+  bottom: -24px;
+  width: 70%;
+  height: 100px;
+  background-color: #572de4;
+  color: white;
+  left: 60px;
+  opacity: 0;
+  transition: var(--transition);
+}
+.team-member:hover .team-member-content {
+  opacity: 1;
+  bottom: 24px;
+}
+#contact {
+  position: relative;
+
+  z-index: 2;
+}
+#contact::after {
+  content: "";
+  background: linear-gradient(
+      rgba(var(--c-brand-rgb), 0.8),
+      rgba(var(--c-brand-rgb), 0.8)
+    ),
+    url(https://www.atsinc.com/hubfs/Blogs/Corporate%20Recruiting/Pros%20and%20Cons%20of%20Open%20Office%20Environment/Employees-working-in-open-office.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 70%;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+#contact .form-control {
+  border-radius: 0;
+}
+#contact .form-control:focus {
+  box-shadow: none;
+  border-color: #572de4;
+}
+#blogs a {
+  color: #572de4;
+}
+footer {
+  padding: 50px;
+}
+.footer-top,
+.footer-bottom {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.footer-bottom {
+  border-top: 1px solid rgb(255, 255, 255, 0.7);
+  padding-top: 40px;
+}
+footer p,
+footer a,
+footer li {
+  color: rgb(255, 255, 255, 0.7);
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+footer .line {
+  width: 40px;
+}
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(255, 255, 255, 0.1);
+  color: #000407;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: white;
+}
+.social-icons a:hover {
+  background-color: var(--c-brand);
+  color: white;
+}
+.team-member {
+  margin-bottom: 100px;
+}
